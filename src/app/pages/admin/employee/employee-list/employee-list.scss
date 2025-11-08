@@ -1,0 +1,202 @@
+.admin-employee-page {
+    --background: #fff;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    background: #f6f8fb;
+
+    .header {
+        padding: 14px 16px 10px;
+        background: #fff;
+        border-bottom-left-radius: 10px;
+        border-bottom-right-radius: 10px;
+        box-shadow: 0 2px 8px rgba(0, 0, 0, 0.04);
+        position: sticky;
+        top: 0;
+        z-index: 20;
+
+        .header-top {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+
+            h2 {
+                margin: 0;
+                font-size: 20px;
+                font-weight: 700;
+                color: #111;
+            }
+
+            .icons ion-icon {
+                font-size: 20px;
+                color: #2563eb;
+                margin-left: 12px;
+            }
+
+            .back-icon {
+                font-size: 28px;
+                color: #2563eb;
+            }
+        }
+
+        .search-row {
+            display: flex;
+            gap: 10px;
+            margin-top: 10px;
+            align-items: center;
+        }
+
+        .search-box {
+            display: flex;
+            align-items: center;
+            gap: 8px;
+            background: #f1f3fa;
+            border-radius: 999px;
+            padding: 8px 12px;
+            flex: 1;
+            box-shadow: 0 2px 8px rgba(0, 0, 0, 0.03);
+
+            .search-icon {
+                color: #6b7280;
+                font-size: 18px;
+            }
+
+            input {
+                border: none;
+                outline: none;
+                background: transparent;
+                font-size: 14px;
+                color: #111;
+                width: 100%;
+            }
+        }
+
+        .filter-select {
+            min-width: 110px;
+        }
+
+        .subtitle {
+            font-size: 13px;
+            color: #6b7280;
+            margin-top: 8px;
+        }
+    }
+
+    .employee-list {
+        padding: 14px;
+        display: flex;
+        flex-direction: column;
+        gap: 12px;
+        overflow-y: auto;
+        flex: 1;
+        padding-bottom: 90px;
+    }
+
+    .empty {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        gap: 8px;
+        color: #6b7280;
+        padding: 30px 0;
+
+        ion-icon {
+            font-size: 48px;
+            color: #2563eb;
+        }
+    }
+
+    .employee-card {
+        display: flex;
+        flex-direction: column;
+        gap: 10px;
+        background: #fff;
+        border-radius: 14px;
+        padding: 12px;
+        box-shadow: 0 6px 18px rgba(0, 0, 0, 0.06);
+        transition: transform 0.18s ease, box-shadow 0.18s ease;
+
+        &:hover {
+            transform: translateY(-4px);
+            box-shadow: 0 12px 28px rgba(0, 0, 0, 0.08);
+        }
+
+        .employee-top {
+            display: flex;
+            gap: 12px;
+            align-items: center;
+
+            .avatar {
+                width: 64px;
+                height: 64px;
+                border-radius: 12px;
+                object-fit: cover;
+                box-shadow: 0 6px 12px rgba(0, 0, 0, 0.06);
+            }
+
+            .info {
+                h3 {
+                    margin: 0;
+                    font-size: 16px;
+                    font-weight: 700;
+                    color: #111;
+                }
+
+                .meta {
+                    margin: 6px 0 0;
+                    font-size: 13px;
+                    color: #6b7280;
+                }
+
+                .badges {
+                    margin-top: 8px;
+                    display: flex;
+                    gap: 8px;
+                }
+            }
+        }
+
+        .employee-actions {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+
+            ion-toggle {
+                --knob-background: #fff;
+                --handle-background: #2563eb;
+            }
+
+            .action-btns {
+                display: flex;
+                gap: 8px;
+
+                ion-button {
+                    --padding-start: 8px;
+                    --padding-end: 8px;
+                    --border-radius: 10px;
+                    font-size: 13px;
+                }
+            }
+        }
+    }
+
+    ion-fab-button {
+        --border-radius: 50%;
+        box-shadow: 0 8px 28px rgba(37, 99, 235, 0.25);
+        animation: float 2.6s ease-in-out infinite;
+    }
+
+    @keyframes float {
+        0% {
+            transform: translateY(0);
+        }
+
+        50% {
+            transform: translateY(-6px);
+        }
+
+        100% {
+            transform: translateY(0);
+        }
+    }
+}
